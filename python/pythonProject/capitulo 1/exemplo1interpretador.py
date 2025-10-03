@@ -1,0 +1,1 @@
+# o interpretador do python é um programa qe lé e executa o código python.
